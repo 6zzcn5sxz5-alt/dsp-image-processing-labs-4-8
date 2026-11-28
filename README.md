@@ -14,7 +14,7 @@
 | 10 | [Low-Light Enhancement with SID](lab10/) | MATLAB R2025b |
 | 11 | [Studded Tire Checkpoint](lab11/) | Python and PyTorch |
 
-The reports include the processing steps, exported figures, and measured results. Each lab also includes a MATLAB script.
+The reports include the processing steps, exported figures, measured results, and reproduction instructions. Lab 11 includes an executed Python notebook.
 
 ## Reproducing the results
 
