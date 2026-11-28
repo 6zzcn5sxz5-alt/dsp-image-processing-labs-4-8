@@ -1,0 +1,7 @@
+Input,Rank,Class,Confidence_percent
+Original,1,bell pepper,48.55
+Original,2,cucumber,21.12
+Original,3,maraca,8.78
+Color masked,1,hip,23.53
+Color masked,2,ladybug,18.92
+Color masked,3,bell pepper,18.04

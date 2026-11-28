@@ -1,0 +1,8 @@
+Measurement,Value
+Sobel edge pixels,4757
+Prewitt edge pixels,4740
+Canny edge pixels,6821
+Laplacian of Gaussian edge pixels,8386
+Otsu threshold (0-1),0.396078431372549
+Foreground percent,27.4515787760417
+8-connected components,89
