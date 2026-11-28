@@ -1,0 +1,12 @@
+split_a,image_a,split_b,image_b,hamming,exact
+train,83.jpg,test,81.jpg,0,True
+train,885921480_2578495162665840_2534509691923925842_n.jpg,val,885921480_2578495162665840_2534509691923925842_n.jpg,0,True
+train,38.jpg,val,24.jpg,2,False
+train,38.jpg,val,68.jpg,1,False
+train,40.jpg,val,76.jpg,2,False
+train,51.jpg,val,13.jpg,2,False
+train,51.jpg,test,26.jpg,2,False
+train,61.jpg,val,13.jpg,0,True
+train,61.jpg,test,26.jpg,0,True
+train,67.jpg,test,71.jpg,0,True
+val,13.jpg,test,26.jpg,0,True

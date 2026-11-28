@@ -11,6 +11,8 @@
 | 7 | [Traditional vs. AI Gaussian Denoising](lab7/) | Python and PyTorch |
 | 8 | [Hybrid Traditional + AI Pipeline](lab8/) | Python and PyTorch |
 | 9 | [Tire Stud Detection without AI](lab9/) | MATLAB R2025b |
+| 10 | [Low-Light Enhancement with SID](lab10/) | MATLAB R2025b |
+| 11 | [Studded Tire Checkpoint](lab11/) | Python and PyTorch |
 
 The reports include the processing steps, exported figures, and measured results. Each lab also includes a MATLAB script.
 

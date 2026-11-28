@@ -1,0 +1,5 @@
+original/dataset_v2_split/
+original/best.pt
+original/manifest.csv
+*/val/
+*/test/

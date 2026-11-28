@@ -1,0 +1,5 @@
+Image,MeanLuminance,MeanGradient
+Supplied example,0.04592992,0.1126764
+Simulated low light,0.0185471,0.07621274
+SID on simulated input,0.08966868,0.0331284
+SID on supplied image,0.2038788,0.08165527
