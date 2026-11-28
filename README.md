@@ -1,12 +1,16 @@
-# Digital Signal Processing | Image Processing Labs 4–8
+# Digital Signal Processing | Image Processing Labs
 
 | Lab | Report | Environment used for the results |
 | --- | --- | --- |
+| 1 | [Image as a 2D Signal](lab1/) | MATLAB R2025b |
+| 2 | [2-D Convolution and FIR Filters](lab2/) | MATLAB R2025b |
+| 3 | [Frequency-Domain Filtering](lab3/) | MATLAB R2025b |
 | 4 | [Noise and Filtering](lab4/) | MATLAB R2025b |
 | 5 | [Edge Detection and Segmentation](lab5/) | MATLAB R2025b |
 | 6 | [Integrated Image Processing](lab6/) | MATLAB R2025b |
 | 7 | [Traditional vs. AI Gaussian Denoising](lab7/) | Python and PyTorch |
 | 8 | [Hybrid Traditional + AI Pipeline](lab8/) | Python and PyTorch |
+| 9 | [Tire Stud Detection without AI](lab9/) | MATLAB R2025b |
 
 The reports include the processing steps, exported figures, and measured results. Each lab also includes a MATLAB script.
 
